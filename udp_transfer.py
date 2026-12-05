@@ -27,7 +27,7 @@ def server():
             s.sendto(seq.to_bytes(4, "big"), addr)   
             if typ == END:
                 f.close()
-                print(f"[server] sends {total} bytes, {time.time() - start:.3f} sec")
+                print(f"[server] received {total} bytes, {time.time() - start:.3f} sec")
                 return
         elif seq < expected:   
             s.sendto(seq.to_bytes(4, "big"), addr)
