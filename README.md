@@ -14,7 +14,7 @@ Two small Python programs that send a file from one computer to another.
    python udp_transfer.py server
    ```
 
-2. On the other computer, run the client:
+2. On the other computer (terminal), run the client:
 
    ```
    python tcp_transfer.py client <server_ip> <file_path>
